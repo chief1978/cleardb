@@ -3,7 +3,7 @@
 # === Конфигурация ===
 REQUIRED_SPACE_MB=5000                                      # Минимум 5 GB
 DISK_PATH="/var/lib/docker"                                 # Раздел для проверки
-DOCKER_CONTAINER="db"                                       # Название контеёнера
+DOCKER_CONTAINER="anyconnectusersandsyslog-db-1"            # Название контеёнера
 DB_NAME="netflow"                                           # База данных
 DB_USER="netflow"                                           # Имя пользователя БД
 SCHEMA_NAME="netflow"                                       # Схема БД
